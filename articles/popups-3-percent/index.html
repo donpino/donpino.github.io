@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>“Pop-ups convert at 3.09%”: what that figure leaves out, and a field experiment on the rest of the visit | DropoffAudit</title>
+<meta name="description" content="The 3.09% is a rate on the pop-up itself. A field experiment on 128,090 visits also counted the pages people went on to view, and found it depended on when and where the pop-up appeared.">
+<link rel="canonical" href="https://dropoffaudit.me/articles/popups-3-percent/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DropoffAudit">
+<meta property="og:title" content="“Pop-ups convert at 3.09%”: what that figure leaves out, and a field experiment on the rest of the visit">
+<meta property="og:description" content="The 3.09% is a rate on the pop-up itself. A field experiment on 128,090 visits also counted the pages people went on to view, and found it depended on when and where the pop-up appeared.">
+<meta property="og:url" content="https://dropoffaudit.me/articles/popups-3-percent/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "“Pop-ups convert at 3.09%”: what that figure leaves out, and a field experiment on the rest of the visit",
+ "description": "The 3.09% is a rate on the pop-up itself. A field experiment on 128,090 visits also counted the pages people went on to view, and found it depended on when and where the pop-up appeared.",
+ "author": {
+  "@type": "Person",
+  "name": "Luca Panetto",
+  "url": "https://dropoffaudit.me/about/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "DropoffAudit",
+  "url": "https://dropoffaudit.me/"
+ },
+ "datePublished": "2026-12-08",
+ "dateModified": "2026-12-08",
+ "mainEntityOfPage": "https://dropoffaudit.me/articles/popups-3-percent/",
+ "inLanguage": "en"
+}
+</script>
+<meta name="color-scheme" content="light">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/articles/article.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap head-row">
+    <a class="mark" href="/">
+      <span class="tick" aria-hidden="true"></span>
+      <span><span>dropoff</span><span class="a">audit</span><span class="m">.me</span></span>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="/">Home</a><a href="/sample-audit/">Sample audit</a><a href="/articles/">Articles</a><a href="/faq/">FAQ</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="grid">
+      <div class="rail"><p class="label">Pop-ups</p></div>
+      <div class="col col-paper">
+
+        <a class="back" href="/articles/"><svg width="15" height="13" viewBox="0 0 15 13" fill="none" aria-hidden="true"><path d="M14 6.5H2M7.5 1.5l-5 5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>All articles</span></a>
+        <div class="paper-stack">
+        <span class="sheet" aria-hidden="true"></span>
+        <article class="paper">
+        <p class="wm" aria-hidden="true">dropoff<i>audit</i><em>.me</em> · Articles</p>
+        <h1>“Pop-ups convert at 3.09%”: what that figure leaves out, and a field experiment on the rest of the visit</h1>
+        <p class="meta">December 2026 · <a href="/about/">Luca Panetto</a></p>
+        <p class="lede">You may have read that the average pop-up converts at 3.09%. I went looking for the study. The figure is attributed to Sumo, a pop-up company now called BDOW, and I could not read the original. Whatever its exact method, it is a rate on the pop-up itself: how many of the people or displays it reached ended in a sign-up. It does not say what the pop-up did to everyone else's visit. On that question I found a field experiment run on a real website, and a vendor's own tests against showing nothing. The experiment's answer depends on when and where the pop-up appeared.</p>
+
+        <h2>Where I met the number</h2>
+        <p>One place it still sits is a 2019 post on WordStream, updated in December 2023. It says the average pop-up, of "almost 2 billion tested by Sumo", "converted at 3.09%, and the best around 9.28%".<a class="ref" href="#s1">1</a> The words "almost 2 billion" link to a page on sumo.com. When I opened that link on 7 December 2026, it showed a page for a different product, an AI tool called Refract.</p>
+        <p>Sumo now calls itself BDOW. Its pop-up statistics page, published in May 2026, says that in 2016 "Sumo (now BDOW!) analyzed 1.75 billion pop-ups".<a class="ref" href="#s2">2</a> The 3.09% is not on that page. It quotes newer averages from other pop-up companies, 4.82%, 3.49% and 11.09%, and says why they differ: "Some studies count every display, some count only pop-ups that received engagement." I could not read Sumo's original page, so I cannot tell you how it counted.</p>
+        <p>Whatever the method, each of these figures divides sign-ups by the people or displays the pop-up reached. None of them looks at what the rest of the visitors did next.</p>
+
+        <h2>A field experiment on the rest of the visit</h2>
+        <p>In December 2000 Wendy Moe, who published the study in 2006 from the University of Maryland, ran a field experiment on a busy movie website, one with reviews, trailers and actor pages and nothing for sale.<a class="ref" href="#s3">3</a> The pop-up asked visitors to sign up for a weekly newsletter, with no discount attached, and it was shown only to visitors who had not signed up or seen it before.</p>
+        <ul class="points">
+          <li><strong>Four days with a pop-up</strong>: 83,136 visits eligible for it, of which 38,834 actually saw it. The pop-up came on the first, second or fourth page of the visit, and either at once or 15 or 30 seconds after the page opened.</li>
+          <li><strong>One day without</strong>: 44,954 visits as the comparison.</li>
+          <li><strong>Two measures</strong>: clicks on the pop-up, and the number of pages each visit went on to view. Moe uses the second as a sign of whether people left early.</li>
+        </ul>
+        <ul class="figures">
+          <li><span class="n">0.81%</span><span class="t">of visitors who saw the pop-up clicked on it</span></li>
+          <li><span class="n">3.06</span><span class="t">pages per visit when the pop-up came on the first page, against 3.45 on the day without pop-ups</span></li>
+          <li><span class="n">7.53</span><span class="t">pages when it came on the second page, against 7.07 for visits of at least two pages on the day without pop-ups</span></li>
+        </ul>
+        <p>So a pop-up on the first page went with shorter visits, and one on the second page with slightly longer ones; Moe calls that increase "very slight". On the fourth page the difference, 11.66 against 11.59, was not statistically significant. Taken all together, the days with a pop-up and the day without averaged almost the same, 3.47 and 3.45 pages per visit.</p>
+        <p>Waiting within the page did not help: a pop-up that appeared 15 or 30 seconds after the page opened got fewer clicks than one that appeared at once, 0.65% against 1.14%, and shorter visits, 5.61 pages against 6.39. The page it landed on mattered as much. On a page about one film, visits went on for 6.31 pages; on a page of links, like the homepage, 4.86. A pop-up held back to a later page shortened visits, compared with the day without pop-ups, when it landed on a page of links, and lengthened them when it landed on a page about one film.</p>
+        <p>Moe offers two explanations. One is that people concentrate harder on what they were doing when interrupted. The other is that a pop-up on a film page, once the visitor has found what they came for, does not feel like an interruption at all.</p>
+
+        <div class="limits">
+          <p class="lh">What this experiment does not show</p>
+          <ul class="points">
+            <li>Random assignment of each visitor. The website could not do it, so each condition ran at a set time of day (day, evening or night) and the comparison was a different day. Moe reports no significant effect of the time of day or the day of the week.</li>
+            <li>Purchases or bookings. The site sold nothing; the measure is pages viewed, not who left.</li>
+            <li>Today's web. One website, one newsletter pop-up, desktop browsing in 2000. Phones and the pop-ups of 2026 were not part of it.</li>
+            <li>A pop-up covering a button to buy or book. This one offered a newsletter on a site about films.</li>
+          </ul>
+        </div>
+
+        <h2>A vendor's tests against showing nothing</h2>
+        <p>Wisepops, the pop-up company behind the 4.82% average, published an Incrementality Report in 2026.<a class="ref" href="#s6">6</a> It counts 247 tests on its clients' sites since January 2024 in which a random group of visitors saw no pop-up at all; 204 of them concluded. In the roughly 21 tests that reached a clear verdict, it writes, "the campaign beat showing nothing about 86% of the time, and the median gain on the campaign's goal was roughly +20%". It calls that median "a small sample, so treat it as directional", and puts conversion gains at about 1% to 8% across the middle range.</p>
+        <p>This is the right design, a group that sees nothing, and it points the other way from the worry that pop-ups simply drive people off. But it is a company that sells pop-ups, reporting on its own clients; the measure is each campaign's own goal, not the pages people viewed or whether they left; and the report does not list the tests.</p>
+
+        <h2>What people say about pop-ups</h2>
+        <p>In 2017 Nielsen Norman Group, a firm that studies how people use websites, showed 452 adults in the United States 23 sketches of advertising formats and asked how much they disliked each, from 1 to 7.<a class="ref" href="#s4">4</a> The average across all formats was 5.23, which the authors call "slight annoyance". On desktop, ads in a window over the page tied for most disliked with autoplaying videos, ads that push the text around as they load, and ads disguised as content. On phones, the window over the page and the ads that push the text around were rated significantly worse than all the others except unskippable video ads and disguised ones.</p>
+        <p>Two cautions. These were advertisements for someone else, not a website's own offer. And a rating of a sketch is an opinion, not a measure of who left.</p>
+
+        <h2>What Google says</h2>
+        <p>Google's guidance for site owners calls them intrusive interstitials and dialogs: "page elements that obstruct users' view of the content".<a class="ref" href="#s5">5</a> It says they "may frustrate" users and "erode their trust", and that they can make it hard for search engines to understand the page. Its advice is to use a banner that takes up "a small fraction of the screen" instead of covering the whole page. The page gives no figures.</p>
+
+        <h2>What I take from this</h2>
+        <ul class="points">
+          <li><strong>A pop-up's rate measures the pop-up.</strong> 3.09%, 4.82% or 11.09%, it is the share of people or displays that ended in a sign-up, counted in different ways. It does not tell you what the pop-up did to the rest of your visitors.</li>
+          <li><strong>Timing and the page it lands on made the difference.</strong> In the one field experiment I found with a published method, the same pop-up went with shorter visits on the first page and slightly longer ones on the second.</li>
+          <li><strong>Look at your own site on a phone, on the first page.</strong> If something covers the page before a visitor has found what they came for, that is one of the cases where the experiment found shorter visits. In <a href="/website-audit-small-business/">an audit</a> I open a site as a new visitor would and note anything that sits on top of the main button.</li>
+        </ul>
+
+        <a class="back back-end" href="/articles/"><svg width="15" height="13" viewBox="0 0 15 13" fill="none" aria-hidden="true"><path d="M14 6.5H2M7.5 1.5l-5 5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back to all articles</span></a>
+
+        <h2 id="sources">Sources</h2>
+        <p class="small">Each source was opened and read before this page was written, except Sumo's original 2016 page, which I could not open. Where a source comes from a company that sells a related product or service, it says so.</p>
+        <ol class="sources">
+          <li id="s1">Smith, B. (2019; last updated 18 December 2023). 7 Surprisingly Effective Pop-up Advertising Strategies. <em>WordStream</em>. <a href="https://www.wordstream.com/blog/ws/2019/09/23/pop-up-advertising" rel="noopener">wordstream.com/blog/ws/2019/09/23/pop-up-advertising</a>. Opened on 7 December 2026.
+            <span class="design"><b>Type:</b> blog post on the site of a company that sells advertising software, written by the founder of another firm; the post promotes its own pop-up templates. It repeats the figure; it is not the study.</span></li>
+          <li id="s2">BDOW (2026, 26 May). Pop-up Statistics: What Actually Converts and What Doesn't. <em>BDOW</em>. <a href="https://bdow.com/stories/pop-up-statistics/" rel="noopener">bdow.com/stories/pop-up-statistics</a>. Read in full on 7 December 2026.
+            <span class="design"><b>Type:</b> company page by a seller of pop-up software (formerly Sumo). It quotes benchmarks from other pop-up companies; no method of its own is given.</span></li>
+          <li id="s3">Moe, W. W. (2006). A field experiment to assess the interruption effect of pop-up promotions. <em>Journal of Interactive Marketing</em>, 20(1), 34-44. <a href="https://doi.org/10.1002/dir.20054" rel="noopener">doi.org/10.1002/dir.20054</a>. Read in full on 7 December 2026.
+            <span class="design"><b>Design:</b> field experiment on an informational movie website, December 2000, four days with a newsletter pop-up (83,136 eligible visits, 38,834 shown it) and one control day without (44,954 visits); conditions assigned by time of day in a Latin square, not by visitor. Academic journal article.</span></li>
+          <li id="s4">Fessenden, T. (2017, 4 June). The Most Hated Online Advertising Techniques. <em>Nielsen Norman Group</em>. <a href="https://www.nngroup.com/articles/most-hated-advertising-techniques/" rel="noopener">nngroup.com/articles/most-hated-advertising-techniques</a>. Read in full on 7 December 2026.
+            <span class="design"><b>Design:</b> online survey of 452 adults in the United States not working in IT or marketing, ratings of 23 wireframes of ad formats on a 1 to 7 scale. Research firm with a published method, not peer reviewed.</span></li>
+          <li id="s5">Google Search Central. Avoid intrusive interstitials and dialogs. <a href="https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials" rel="noopener">developers.google.com/search/docs/appearance/avoid-intrusive-interstitials</a>. Last updated 10 December 2025; read in full on 7 December 2026.
+            <span class="design"><b>Type:</b> guidance for site owners from Google. No data given.</span></li>
+          <li id="s6">Lawrowski, P. (2026). The Incrementality Report. <em>Wisepops</em>. <a href="https://wisepops.com/reports/incrementality-report" rel="noopener">wisepops.com/reports/incrementality-report</a>. Read in full on 7 December 2026.
+            <span class="design"><b>Design:</b> 247 tests on client sites since January 2024 with a random control group that saw no pop-up (204 concluded, about 21 with a clear verdict behind the headline figures), measured on each campaign's goal. Company research by a seller of pop-up software, not peer reviewed; the tests are not listed.</span></li>
+        </ol>
+
+
+        </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div class="rail"></div>
+      <div class="col">
+        <nav class="foot-cols" aria-label="Footer">
+          <div>
+            <p class="fh">The audit</p>
+            <a href="/">DropoffAudit home</a>
+            <a href="/website-conversion-audit/">What a conversion audit is</a>
+            <a href="/sample-audit/">Sample audit</a>
+            <a href="/#buy">Price and what you get</a>
+          </div>
+          <div>
+            <p class="fh">Guides</p>
+            <a href="/conversion-audit-checklist/">Conversion audit checklist</a>
+            <a href="/landing-page-audit/">Landing page audit</a>
+            <a href="/homepage-audit/">Homepage audit</a>
+            <a href="/booking-page-audit/">Booking page audit</a>
+            <a href="/conversion-audit-cost/">Conversion audit cost</a>
+            <a href="/website-audit-small-business/">Website audit for small business</a>
+            <a href="/articles/">Articles</a>
+            <a href="/faq/">FAQ</a>
+          </div>
+          <div>
+            <p class="fh">About</p>
+            <a href="/about/">Who writes this site</a>
+            <a href="mailto:luca@dropoffaudit.me">luca@dropoffaudit.me</a>
+          </div>
+          <div>
+            <p class="fh">Legal</p>
+            <a href="/privacy/">Privacy notice</a>
+            <a href="/terms/">Terms</a>
+            <a href="/privacy/#operator">Legal details</a>
+            <button type="button" class="cookie-link" data-cookie-settings hidden>Cookie settings</button>
+          </div>
+        </nav>
+        <p class="small" style="margin-top:24px">© <span id="yr">2026</span> DropoffAudit</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/year.js"></script>
+<script src="/consent.js" defer></script>
+</body>
+</html>
